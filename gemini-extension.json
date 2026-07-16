@@ -1,0 +1,11 @@
+{
+  "name": "toolsnap-gemini-extension",
+  "version": "1.0.0",
+  "description": "Deterministic web and document extraction via the ToolSnap MCP server.",
+  "mcpServers": {
+    "toolsnap": {
+      "httpUrl": "https://mcp.toolsnap.app/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
