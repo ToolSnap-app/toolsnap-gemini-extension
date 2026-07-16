@@ -8,7 +8,7 @@ HTML).
 ## Install
 
 ```bash
-gemini extensions install https://github.com/icosaedro-git/toolsnap-gemini-extension
+gemini extensions install https://github.com/ToolSnap-app/toolsnap-gemini-extension
 ```
 
 That's it. ToolSnap is a remote MCP server (streamable HTTP) on Cloudflare —
